@@ -1,245 +1,159 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GEQTC2JBN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9GEQTC2JBN');
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@gitmenezes | Portfólio de Tecnologia</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GEQTC2JBN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-9GEQTC2JBN');
-</script>
-    <style>
-        /* Configuração de Fonte Inter */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-        :root {
-            font-family: 'Inter', sans-serif;
-        }
-        /* Cor de destaque principal */
-        .btn-primary {
-            background-color: #4f46e5; /* indigo-600 */
-        }
-        .btn-primary:hover {
-            background-color: #4338ca; /* indigo-700 */
-        }
-        /* Estilo para links de referência menores */
-        .ref-link {
-            transition: transform 0.1s ease;
-        }
-        .ref-link:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alexandre Menezes Ferreira — Tecnologia sem idade</title>
+<meta name="description" content="Alexandre Menezes Ferreira: autor de e-books de inteligência artificial, apresentador do podcast Nunca é Tarde pra Tecnologia e criador de conteúdo sobre IA para o público 40+.">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#111936; --card:#161f42; --line:#26336b;
+    --txt:#eef1ff; --muted:#a7b0d8; --accent:#ffb020; --accent2:#22c1a3;
+    --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--txt);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:24px 18px 64px}
+  header{text-align:center;padding:48px 10px 8px}
+  .avatar{width:128px;height:128px;border-radius:50%;border:4px solid var(--accent);object-fit:cover;background:var(--card)}
+  h1{font-size:2.1rem;margin-top:16px;letter-spacing:.3px}
+  .tagline{color:var(--muted);font-size:1.08rem;margin-top:6px}
+  .badges{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .badge{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:5px 13px;border-radius:999px;font-size:.85rem}
+  .badge b{color:var(--accent)}
+  section{margin-top:44px}
+  h2{font-size:1.45rem;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  h2 .bar{width:34px;height:4px;background:var(--accent);border-radius:2px;display:inline-block}
+  .sub{color:var(--muted);margin-bottom:18px}
+  .podcast{background:linear-gradient(135deg,#1a2450,#101736);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center}
+  .podcast img{width:190px;height:190px;border-radius:14px;object-fit:cover;background:var(--card)}
+  .podcast h3{font-size:1.35rem;margin-bottom:6px}
+  .podcast p{color:var(--muted)}
+  .btn{display:inline-block;margin-top:14px;background:var(--accent);color:#141414;font-weight:700;padding:11px 22px;border-radius:999px}
+  .btn:hover{text-decoration:none;filter:brightness(1.07)}
+  .btn.green{background:var(--accent2);color:#06251e}
+  .eps{margin-top:16px;display:grid;gap:10px}
+  .ep{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .ep span{color:var(--muted);font-size:.9rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column}
+  .book h3{font-size:1.02rem;line-height:1.35;flex:1}
+  .price{color:var(--accent);font-weight:800;font-size:1.12rem;margin:10px 0 12px}
+  .buy{background:var(--accent);color:#141414;text-align:center;font-weight:700;padding:9px 10px;border-radius:10px}
+  .buy:hover{text-decoration:none;filter:brightness(1.07)}
+  .kit{border-color:var(--accent)}
+  .kit .tag{align-self:flex-start;background:var(--accent);color:#141414;font-size:.72rem;font-weight:800;padding:2px 9px;border-radius:999px;margin-bottom:9px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .skill h3{color:var(--accent2);font-size:1.02rem;margin-bottom:6px}
+  .skill p{color:var(--muted);font-size:.95rem}
+  .about{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .about p{color:var(--muted);margin-bottom:10px}
+  .about p b{color:var(--txt)}
+  .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .social a{background:var(--card);border:1px solid var(--line);padding:9px 16px;border-radius:999px;color:var(--txt);font-size:.92rem}
+  .social a:hover{border-color:var(--accent);text-decoration:none}
+  footer{margin-top:56px;text-align:center;color:var(--muted);font-size:.88rem}
+  @media (max-width:640px){.podcast{grid-template-columns:1fr;text-align:center}.podcast img{margin:0 auto}h1{font-size:1.7rem}}
+</style>
 </head>
-<body class="bg-gray-50 min-h-screen">
-    <!-- Main Container: Centered and responsive max-width -->
-    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-4xl">
+<body>
+<div class="wrap">
 
-        <!-- Header/Hero Section (Profile and Mottos) -->
-        <header class="bg-white p-6 md:p-10 rounded-xl shadow-lg mb-10 border-t-4 border-indigo-600">
-            <div class="flex flex-col items-center text-center">
-                <!-- Profile Picture -->
-                <div class="relative mb-6">
-                    <img
-                        src="https://scontent.fcaw3-1.fna.fbcdn.net/v/t39.30808-1/574276923_25216744664586255_1837557459383387364_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=1d2534&_nc_ohc=2Ki1Thf9HwAQ7kNvwHFQ67N&_nc_oc=Adl9UkbzupOjLkbP8Bw8UyskSd00xurGuiMVSgo2pmXyPB-SI7FJg7MQwuz5ZUoLrs&_nc_zt=24&_nc_ht=scontent.fcaw3-1.fna&_nc_gid=eqLyV7xBlApZV6DOHVMScQ&oh=00_AfhQsLIrKXxNu_VtYXBYYM6q1_6PE-KxBpqQDpoeajF4Bg&oe=690D22C5"
-                        onerror="this.onerror=null;this.src='https://placehold.co/128x128/9CA3AF/FFFFFF?text=AM';"
-                        alt="Foto de Perfil do Alexandre Menezes Ferreira"
-                        class="w-32 h-32 rounded-full object-cover ring-4 ring-indigo-500 shadow-xl"
-                    />
-                    <span class="absolute bottom-0 right-0 block h-6 w-6 rounded-full bg-green-500 ring-2 ring-white"></span>
-                </div>
-
-                <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-2">Alexandre Menezes Ferreira</h1>
-                <p class="text-xl font-medium text-indigo-600 mb-4">@gitmenezes | Desenvolvedor & Entusiasta Tech</p>
-
-                <div class="mt-4 space-y-2 text-lg text-gray-600 italic">
-                    <p class="leading-relaxed">"Sejam bem vindos!"</p>
-                    <p class="leading-relaxed">"Se Deus permite, a gente segue..."</p>
-                    <p class="leading-relaxed font-semibold text-gray-700">"Não deixe para amanhã o que você pode aprender hoje!"</p>
-                </div>
-            </div>
-        </header>
-
-        <!-- Section: Aplicativos e Ferramentas Próprias -->
-        <section class="mb-10 p-6 bg-white rounded-xl shadow-md">
-            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
-                <i data-lucide="rocket" class="w-6 h-6 mr-3 text-indigo-600"></i>
-                Aplicativos e Ferramentas Próprias
-            </h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <!-- ELI5 -->
-                <a href="eli5.html" role="button" class="btn-primary flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>ELI5</span>
-                    <i data-lucide="lightbulb" class="w-5 h-5"></i>
-                </a>
-                <!-- Gerar Prompts -->
-                <a href="geraprompt.html" role="button" class="btn-primary flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>Gerar Prompts para AI generativa</span>
-                    <i data-lucide="wand-2" class="w-5 h-5"></i>
-                </a>
-                <!-- Flip Cards (Corpo Humano) -->
-                <a href="flipcards.html" role="button" class="bg-indigo-500 hover:bg-indigo-600 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>Pratique Inglês c/ Flip Cards (Corpo Humano)</span>
-                    <i data-lucide="brain" class="w-5 h-5"></i>
-                </a>
-                <!-- Expressões -->
-                <a href="expressions.html" role="button" class="bg-indigo-500 hover:bg-indigo-600 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>Pratique Inglês c/ Flip Cards (Expressões)</span>
-                    <i data-lucide="speech" class="w-5 h-5"></i>
-                </a>
-                <!-- Utensílios Domésticos -->
-                <a href="domesticos.html" role="button" class="bg-indigo-500 hover:bg-indigo-600 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>Pratique Inglês c/ Flip Cards (Utensílios Domésticos)</span>
-                    <i data-lucide="soup" class="w-5 h-5"></i>
-                </a>
-                <!-- Apps Diversos -->
-                <a href="violao.html" role="button" class="bg-indigo-700 hover:bg-indigo-800 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>App Arms Guitar</span>
-                    <i data-lucide="guitar" class="w-5 h-5"></i>
-                </a>
-                <a href="appTD.html" role="button" class="bg-indigo-700 hover:bg-indigo-800 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>TDitalva</span>
-                    <i data-lucide="app-window" class="w-5 h-5"></i>
-                </a>
-                <a href="Agendador de Tarefas 1.0.html" role="button" class="bg-indigo-700 hover:bg-indigo-800 flex justify-between items-center px-4 py-3 rounded-xl text-white font-semibold shadow-md hover:shadow-lg transition duration-150">
-                    <span>Agendador de Tarefas 1.0 (Memória Local)</span>
-                    <i data-lucide="calendar-check" class="w-5 h-5"></i>
-                </a>
-            </div>
-        </section>
-
-        <!-- Section: Referências Técnicas -->
-        <section class="mb-10 p-6 bg-white rounded-xl shadow-md">
-            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
-                <i data-lucide="library" class="w-6 h-6 mr-3 text-indigo-600"></i>
-                Bibliotecas e Referências Importantes
-            </h2>
-            <div class="flex flex-wrap gap-2">
-                <!-- Links de Referência -->
-                <a href="https://agilemanifesto.org/iso/ptbr/manifesto.html" target="_blank" class="ref-link bg-green-100 text-green-800 hover:bg-green-200 px-3 py-1.5 rounded-full font-medium text-sm">Man. Ágil</a>
-                <a href="https://docs.python.org/pt-br/3/reference/index.html" target="_blank" class="ref-link bg-blue-100 text-blue-800 hover:bg-blue-200 px-3 py-1.5 rounded-full font-medium text-sm">Python Docs</a>
-                <a href="https://pandas.pydata.org/pandas-docs/stable/reference/index.html" target="_blank" class="ref-link bg-blue-100 text-blue-800 hover:bg-blue-200 px-3 py-1.5 rounded-full font-medium text-sm">Pandas</a>
-                <a href="https://numpy.org/doc/stable/reference/" target="_blank" class="ref-link bg-blue-100 text-blue-800 hover:bg-blue-200 px-3 py-1.5 rounded-full font-medium text-sm">Numpy</a>
-                <a href="https://matplotlib.org/stable/contents.html#" target="_blank" class="ref-link bg-blue-100 text-blue-800 hover:bg-blue-200 px-3 py-1.5 rounded-full font-medium text-sm">Matplotlib</a>
-                <a href="https://developer.mozilla.org/pt-BR/docs/Glossary/HTML" target="_blank" class="ref-link bg-pink-100 text-pink-800 hover:bg-pink-200 px-3 py-1.5 rounded-full font-medium text-sm">HTML (MDN)</a>
-                <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference" target="_blank" class="ref-link bg-pink-100 text-pink-800 hover:bg-pink-200 px-3 py-1.5 rounded-full font-medium text-sm">CSS (MDN)</a>
-                <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference" target="_blank" class="ref-link bg-pink-100 text-pink-800 hover:bg-pink-200 px-3 py-1.5 rounded-full font-medium text-sm">JavaScript (MDN)</a>
-                <a href="https://commonmark.org/help/" target="_blank" class="ref-link bg-gray-100 text-gray-800 hover:bg-gray-200 px-3 py-1.5 rounded-full font-medium text-sm">Markdown</a>
-            </div>
-        </section>
-
-        <!-- Section: Downloads -->
-        <section class="mb-10 p-6 bg-white rounded-xl shadow-md">
-            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
-                <i data-lucide="download" class="w-6 h-6 mr-3 text-indigo-600"></i>
-                Downloads de Conteúdo
-            </h2>
-            <div class="downloads space-y-3">
-                <a href="gitmenezes.github.io\docs\GoogleOP.pdf" target="_blank" class="block p-4 bg-indigo-50 hover:bg-indigo-100 rounded-lg transition duration-150">
-                    <h3 class="text-lg font-semibold text-gray-700 flex items-center">
-                        Google - Operadores de Pesquisa Avançados
-                        <i data-lucide="check-circle" class="w-5 h-5 ml-2 text-green-600"></i>
-                    </h3>
-                </a>
-            </div>
-        </section>
-
-        <!-- Section: Plataformas de Cursos Grátis -->
-        <section class="mb-10 p-6 bg-white rounded-xl shadow-md">
-            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
-                <i data-lucide="graduation-cap" class="w-6 h-6 mr-3 text-indigo-600"></i>
-                Plataformas de Cursos Grátis de Tecnologia
-            </h2>
-            <!-- Cards Grid: Responsive 1 column on mobile, 2 on tablet/desktop -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-                <!-- Card 1: Curso em Vídeo -->
-                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-5">
-                    <h5 class="text-xl font-bold text-gray-900 mb-2">Curso em Vídeo</h5>
-                    <p class="text-gray-600 mb-4">Estude gratuitamente e aprenda com conteúdo e professores de qualidade.</p>
-                    <div class="bg-yellow-50 p-3 rounded-lg text-sm text-yellow-800 mb-4">
-                        <p class="font-semibold">Observação:</p>
-                        <p>Os cursos são grátis, mas existe uma taxa para emissão dos certificados.</p>
-                    </div>
-                    <a href="https://www.cursoemvideo.com/" target="_blank" class="block w-full text-center py-2 btn-primary rounded-lg text-white font-medium hover:bg-indigo-700">
-                        Visitar
-                    </a>
-                </div>
-
-                <!-- Card 2: Recode.org -->
-                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-5">
-                    <h5 class="text-xl font-bold text-gray-900 mb-2">Recode.org</h5>
-                    <p class="text-gray-600 mb-4">Empoderamento digital: esse é o objetivo da Recode.</p>
-                    <div class="bg-green-50 p-3 rounded-lg text-sm text-green-800 mb-4">
-                        <p class="font-semibold">Observação:</p>
-                        <p>Emissão de Certificados grátis. Metodologia diferenciada para novas possibilidades.</p>
-                    </div>
-                    <a href="https://recode.org.br/" target="_blank" class="block w-full text-center py-2 btn-primary rounded-lg text-white font-medium hover:bg-indigo-700">
-                        Visitar
-                    </a>
-                </div>
-
-                <!-- Card 3: Escola Virtual.Gov – EV.G -->
-                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-5">
-                    <h5 class="text-xl font-bold text-gray-900 mb-2">Escola Virtual.Gov – EV.G</h5>
-                    <p class="text-gray-600 mb-4">Portal Único de Governo para a oferta de capacitação a distância.</p>
-                    <div class="bg-green-50 p-3 rounded-lg text-sm text-green-800 mb-4">
-                        <p class="font-semibold">Observação:</p>
-                        <p>Emissão de Certificados grátis. Cursos on-line e gratuitos de várias áreas.</p>
-                    </div>
-                    <a href="https://www.escolavirtual.gov.br/" target="_blank" class="block w-full text-center py-2 btn-primary rounded-lg text-white font-medium hover:bg-indigo-700">
-                        Visitar
-                    </a>
-                </div>
-
-                <!-- Card 4: DIGITAL INOVATTION ONE (DIO) -->
-                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-5">
-                    <h5 class="text-xl font-bold text-gray-900 mb-2">DIGITAL INOVATTION ONE (DIO)</h5>
-                    <p class="text-gray-600 mb-4">Cursos com certificado para aprender as tecnologias mais requisitadas pelo mercado.</p>
-                    <div class="bg-yellow-50 p-3 rounded-lg text-sm text-yellow-800 mb-4">
-                        <p class="font-semibold">Observação:</p>
-                        <p>Se você pensa em seguir carreira na área de tecnologia, você precisa conhecer este site!</p>
-                    </div>
-                    <a href="https://web.digitalinnovation.one/" target="_blank" class="block w-full text-center py-2 btn-primary rounded-lg text-white font-medium hover:bg-indigo-700">
-                        Visitar
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="text-center mt-10 p-4 border-t border-gray-200 bg-white rounded-xl shadow-md">
-            <p class="text-sm text-gray-500">&copy;2021-2025 - Alexandre Menezes Ferreira</p>
-        </footer>
-
+  <header>
+    <img class="avatar" src="https://github.com/gitmenezes.png" alt="Foto de Alexandre Menezes Ferreira">
+    <h1>Alexandre Menezes Ferreira</h1>
+    <p class="tagline">Tecnologia sem idade: inteligência artificial explicada de forma simples, para quem tem 40+ — e para todo mundo.</p>
+    <div class="badges">
+      <span class="badge">📍 Italva · RJ</span>
+      <span class="badge">🎙️ Podcast <b>semanal</b></span>
+      <span class="badge">📚 <b>22 e-books</b> + 2 kits publicados</span>
+      <span class="badge">🤖 Autor de conteúdo sobre <b>IA</b></span>
     </div>
+  </header>
 
-    <!-- Script para inicializar Lucide Icons -->
-    <script>
-        lucide.createIcons();
-    </script>
-    <a href="http://www.contadordevisitas.net.br/detalhes/bJR" target="_blank"><img src="https://www.contadordevisitas.net.br/bJR/" alt="Contador de Visitas" title="Contador de Visitas"></a><br><a href="https://www.tabelafipeweb.com.br" target="_blank"><span>tabela fipe</span></a>
+  <!-- PODCAST: atualizar semanalmente com os novos episódios -->
+  <section id="podcast">
+    <h2><span class="bar"></span>🎙️ Meu podcast</h2>
+    <p class="sub">Toda semana, um episódio novo para você perder o medo da tecnologia e usar a IA a seu favor.</p>
+    <div class="podcast">
+      <img src="https://raw.githubusercontent.com/gitmenezes/gitmenezes.github.io/main/img/capa-podcast.jpg" alt="Capa do podcast Nunca é Tarde pra Tecnologia" onerror="this.style.display='none'">
+      <div>
+        <h3>Nunca é Tarde pra Tecnologia</h3>
+        <p>Um podcast jornalístico feito para o público 40+: pesquisas reais sobre o que as pessoas querem aprender, explicadas com calma e sem complicação. Porque a idade nunca será o limite para aprender.</p>
+        <a class="btn green" href="https://open.spotify.com/show/1SxVOOTwHl2qMzgPiRj2UT" target="_blank" rel="noopener">▶ Ouvir no Spotify</a>
+      </div>
+    </div>
+    <div class="eps">
+      <div class="ep"><div><b>Ep. 1 — Você não ficou para trás: deixe seu celular confortável</b><br><span>Estreia · 24/12/2026</span></div><a href="https://open.spotify.com/episode/0oJpK8TIoLPxmZtqUQV1T8" target="_blank" rel="noopener">Ouvir episódio →</a></div>
+      <!-- NOVO EPISÓDIO: copiar o bloco .ep acima, trocar título, data e link -->
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2><span class="bar"></span>👋 Quem sou eu</h2>
+    <div class="about">
+      <p>Sou <b>Alexandre Menezes Ferreira</b>, de Italva, no Rio de Janeiro. Formado em <b>Marketing Digital</b>, com <b>MBA em Liderança e Coaching na Gestão de Pessoas</b>, trabalho nos Correios e estudo tecnologia desde 2021 — Python, machine learning e inteligência artificial.</p>
+      <p>Depois dos 40, descobri que a IA pode ser uma grande aliada de quem acha que "ficou para trás". Hoje escrevo e-books práticos, apresento um podcast semanal e produzo conteúdo para ajudar pessoas comuns a usar a tecnologia com confiança — sem promessas milagrosas, com passo a passo de verdade.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/alexmenfer" target="_blank" rel="noopener">📷 Instagram @alexmenfer</a>
+        <a href="https://github.com/gitmenezes" target="_blank" rel="noopener">💻 GitHub</a>
+        <a href="https://x.com/xandmenezes" target="_blank" rel="noopener">𝕏 @xandmenezes</a>
+        <a href="https://open.spotify.com/show/1SxVOOTwHl2qMzgPiRj2UT" target="_blank" rel="noopener">🎧 Spotify</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2><span class="bar"></span>🤖 Minhas habilidades com IA</h2>
+    <p class="sub">O que eu estudo, pratico e ensino nos meus livros e no podcast.</p>
+    <div class="skills">
+      <div class="skill"><h3>Inteligência artificial aplicada</h3><p>Uso diário de IA para texto, imagem, vídeo, música e áudio — Google Flow, NotebookLM, agentes de IA e assistentes no WhatsApp, sempre com foco prático para leigos.</p></div>
+      <div class="skill"><h3>Programação e automação</h3><p>Python, machine learning e processamento de linguagem natural (PLN), com projetos públicos no GitHub desde 2021 — de bots de Telegram a um app de OCR para os Correios.</p></div>
+      <div class="skill"><h3>Criação de conteúdo digital</h3><p>Produção de e-books, podcasts e vídeos com ferramentas de IA gratuitas ou de baixo custo, do roteiro à capa — o mesmo método que ensino nos meus produtos.</p></div>
+      <div class="skill"><h3>Ensino para iniciantes e 40+</h3><p>Linguagem simples, exemplos do dia a dia e ritmo calmo: tecnologia explicada para quem está começando do zero, em qualquer idade.</p></div>
+    </div>
+  </section>
+
+  <!-- LIVROS: grade de produtos à venda na Hotmart -->
+  <section id="livros">
+    <h2><span class="bar"></span>📚 Meus e-books à venda</h2>
+    <p class="sub">Guias práticos e ilustrados, em linguagem simples. Compra segura pela Hotmart, com 7 dias de garantia.</p>
+    <div class="grid">
+      <div class="book kit"><span class="tag">KIT</span><h3>Kit IA na Prática — Agente de IA, IA do Afiliado e NotebookLM</h3><div class="price">R$ 79,90</div><a class="buy" href="https://pay.hotmart.com/M109171312A" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book kit"><span class="tag">KIT</span><h3>Kit Crie e Venda — Podcast com IA, Primeiro App e WhatsApp para Vender Serviços</h3><div class="price">R$ 64,90</div><a class="buy" href="https://pay.hotmart.com/H109171361A" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>IA do Afiliado</h3><div class="price">R$ 51,30</div><a class="buy" href="https://pay.hotmart.com/K109170779A" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Seu Primeiro Agente de IA</h3><div class="price">R$ 45,00</div><a class="buy" href="https://pay.hotmart.com/O109169765P" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Estude para Concurso com IA</h3><div class="price">R$ 43,60</div><a class="buy" href="https://pay.hotmart.com/A109160715N" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Uma Música Só Sua</h3><div class="price">R$ 43,50</div><a class="buy" href="https://pay.hotmart.com/N109161117I" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Podcast no Celular com IA</h3><div class="price">R$ 42,30</div><a class="buy" href="https://pay.hotmart.com/Y109170939J" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Fotos Antigas Novas de Novo</h3><div class="price">R$ 36,00</div><a class="buy" href="https://pay.hotmart.com/M109160393N" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Decore sem Gastar</h3><div class="price">R$ 34,60</div><a class="buy" href="https://pay.hotmart.com/J109161056K" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Seu Negócio no Google</h3><div class="price">R$ 34,10</div><a class="buy" href="https://pay.hotmart.com/W109160995B" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Edital sem Medo</h3><div class="price">R$ 33,30</div><a class="buy" href="https://pay.hotmart.com/O109170830D" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Meu Primeiro App com IA</h3><div class="price">R$ 31,80</div><a class="buy" href="https://pay.hotmart.com/A109170749W" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Muse no WhatsApp</h3><div class="price">R$ 30,50</div><a class="buy" href="https://pay.hotmart.com/D109159366I" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Crie o Joguinho da Família com IA</h3><div class="price">R$ 30,15</div><a class="buy" href="https://pay.hotmart.com/J109170988W" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>NotebookLM sem Mistério</h3><div class="price">R$ 27,00</div><a class="buy" href="https://pay.hotmart.com/N109170698N" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Chega de Áudio Longo</h3><div class="price">R$ 27,00</div><a class="buy" href="https://pay.hotmart.com/A109170886F" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Guia Ilustrado do Google Flow</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/L109158789L" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>WhatsApp sem Medo 2026</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/G109160810E" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>IA na Lição de Casa</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/X109160903Y" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>WhatsApp para Vender Serviços</h3><div class="price">R$ 25,10</div><a class="buy" href="https://pay.hotmart.com/F109171032S" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Copie e Cole: 100 Prompts para Fotos Incríveis com IA</h3><div class="price">R$ 22,00</div><a class="buy" href="https://pay.hotmart.com/T109160481K" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Vídeo com IA sem Gastar Nada</h3><div class="price">R$ 20,60</div><a class="buy" href="https://pay.hotmart.com/R109160558Q" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Figurinhas da Copa 2026 com IA</h3><div class="price">R$ 17,90</div><a class="buy" href="https://pay.hotmart.com/P109160636O" target="_blank" rel="noopener">Comprar</a></div>
+      <div class="book"><h3>Slides Prontos com IA</h3><div class="price">R$ 15,70</div><a class="buy" href="https://pay.hotmart.com/W109169942K" target="_blank" rel="noopener">Comprar</a></div>
+    </div>
+    <p class="sub" style="margin-top:16px">Os mesmos livros também estão na Monetizze e na Kiwify. Afiliados ganham 50% de comissão em todos os produtos.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Alexandre Menezes Ferreira · Italva/RJ · Página atualizada toda semana com os novos episódios do podcast e os lançamentos.</p>
+  </footer>
+
+</div>
 </body>
 </html>
-
-
-
