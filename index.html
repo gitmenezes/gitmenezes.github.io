@@ -4,196 +4,152 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alexandre Menezes Ferreira — Tecnologia sem idade</title>
-<meta name="description" content="Alexandre Menezes Ferreira: autor de e-books de inteligência artificial, apresentador do podcast Nunca é Tarde pra Tecnologia e criador de conteúdo sobre IA para o público 40+.">
+<meta name="description" content="Alexandre Menezes Ferreira: autor de e-books de inteligência artificial, professor e criador do podcast Nunca é Tarde pra Tecnologia.">
 <style>
-  :root{
-    --bg:#0b1020; --bg2:#111936; --card:#161f42; --line:#26336b;
-    --txt:#eef1ff; --muted:#a7b0d8; --accent:#ffb020; --accent2:#22c1a3;
-    --radius:18px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--txt);line-height:1.6}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:1060px;margin:0 auto;padding:24px 18px 64px}
-  header{text-align:center;padding:48px 10px 8px}
-  .avatar{width:128px;height:128px;border-radius:50%;border:4px solid var(--accent);object-fit:cover;background:var(--card)}
-  h1{font-size:2.1rem;margin-top:16px;letter-spacing:.3px}
-  .tagline{color:var(--muted);font-size:1.08rem;margin-top:6px}
-  .badges{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-  .badge{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:5px 13px;border-radius:999px;font-size:.85rem}
-  .badge b{color:var(--accent)}
-  section{margin-top:44px}
-  h2{font-size:1.45rem;margin-bottom:6px;display:flex;align-items:center;gap:10px}
-  h2 .bar{width:34px;height:4px;background:var(--accent);border-radius:2px;display:inline-block}
-  .sub{color:var(--muted);margin-bottom:18px}
-  .podcast{background:linear-gradient(135deg,#1a2450,#101736);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center}
-  .podcast img{width:190px;height:190px;border-radius:14px;object-fit:cover;background:var(--card)}
-  .podcast h3{font-size:1.35rem;margin-bottom:6px}
-  .podcast p{color:var(--muted)}
-  .btn{display:inline-block;margin-top:14px;background:var(--accent);color:#141414;font-weight:700;padding:11px 22px;border-radius:999px}
-  .btn:hover{text-decoration:none;filter:brightness(1.07)}
-  .btn.green{background:var(--accent2);color:#06251e}
-  .eps{margin-top:16px;display:grid;gap:10px}
-  .ep{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .ep span{color:var(--muted);font-size:.9rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-  .book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column}
-  .book h3{font-size:1.02rem;line-height:1.35;flex:1}
-  .price{color:var(--accent);font-weight:800;font-size:1.12rem;margin:10px 0 12px}
-  .buy{background:var(--accent);color:#141414;text-align:center;font-weight:700;padding:9px 10px;border-radius:10px}
-  .buy:hover{text-decoration:none;filter:brightness(1.07)}
-  .kit{border-color:var(--accent)}
-  .kit .tag{align-self:flex-start;background:var(--accent);color:#141414;font-size:.72rem;font-weight:800;padding:2px 9px;border-radius:999px;margin-bottom:9px}
-  .skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-  .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-  .skill h3{color:var(--accent2);font-size:1.02rem;margin-bottom:6px}
-  .skill p{color:var(--muted);font-size:.95rem}
-  .about{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-  .about p{color:var(--muted);margin-bottom:10px}
-  .about p b{color:var(--txt)}
-  .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-  .social a{background:var(--card);border:1px solid var(--line);padding:9px 16px;border-radius:999px;color:var(--txt);font-size:.92rem}
-  .social a:hover{border-color:var(--accent);text-decoration:none}
-  footer{margin-top:56px;text-align:center;color:var(--muted);font-size:.88rem}
-  @media (max-width:640px){.podcast{grid-template-columns:1fr;text-align:center}.podcast img{margin:0 auto}h1{font-size:1.7rem}}
+:root{
+--bg:#0b1020;--bg2:#111936;--card:#161f42;--line:#26336b;
+--txt:#eef1ff;--muted:#a7b0d8;--accent:#ffb020;--accent2:#22c1a3;
+--radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));color:var(--txt);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 18px 64px}
+header{text-align:center;padding:48px 10px 8px}
+.avatar{width:128px;height:128px;border-radius:50%;border:4px solid var(--accent);object-fit:cover;background:var(--card)}
+h1{font-size:2.1rem;margin-top:16px;letter-spacing:.3px}
+.tagline{color:var(--muted);font-size:1.08rem;margin-top:6px}
+.badges{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.badge{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:5px 13px;border-radius:999px;font-size:.88rem}
+.badge b{color:var(--accent)}
+section{margin-top:44px}
+h2{font-size:1.45rem;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+h2 .bar{width:34px;height:4px;background:var(--accent);border-radius:2px;display:inline-block}
+.sub{color:var(--muted);margin-bottom:18px}
+.podcast{background:linear-gradient(135deg,#1a2450,#101736);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.podcast img{width:190px;height:190px;border-radius:14px;object-fit:cover;background:var(--card)}
+.podcast h3{font-size:1.35rem;margin-bottom:6px}
+.podcast p{color:var(--muted)}
+.btn{display:inline-block;margin-top:14px;background:var(--accent);color:#141414;font-weight:700;padding:11px 18px;border-radius:999px}
+.btn:hover{text-decoration:none;filter:brightness(1.07)}
+.btn.green{background:var(--accent2);color:#06251e}
+.manual{margin-top:16px;background:var(--card);border:1px solid var(--accent);border-radius:var(--radius);padding:18px 20px}
+.manual p{color:var(--txt);font-size:1.02rem}
+.manual .btn{margin-top:12px}
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.ep{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.ep b{display:block;margin-bottom:4px}
+.ep span{color:var(--muted);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.96rem}
+.card .btn{margin-top:12px;padding:9px 15px;font-size:.95rem}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;text-align:center}
+.book img{width:100%;height:250px;object-fit:cover;border-radius:12px;background:#0b1020}
+.book h3{font-size:1rem;margin:10px 0 4px}
+.book p{color:var(--muted);font-size:.92rem}
+.price{color:var(--accent);font-weight:700;margin-top:6px}
+.aff{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.aff .card{text-align:center}
+.aff img{width:110px;height:110px;object-fit:cover;border-radius:12px;background:#fff;margin:0 auto 10px;display:block}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:640px){.podcast img{width:150px;height:150px}h1{font-size:1.75rem}}
 </style>
-<!-- Google Analytics (GA4) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J4DP5L63Y5"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0Z5T6L3T0C"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-J4DP5L63Y5');
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-0Z5T6L3T0C');
 </script>
 </head>
 <body>
 <div class="wrap">
-
-  <header>
-    <img class="avatar" src="https://github.com/gitmenezes.png" alt="Foto de Alexandre Menezes Ferreira">
-    <h1>Alexandre Menezes Ferreira</h1>
-    <p class="tagline">Tecnologia sem idade: inteligência artificial explicada de forma simples, para quem tem 40+ — e para todo mundo.</p>
-    <div class="badges">
-      <span class="badge">📍 Italva · RJ</span>
-      <span class="badge">🎙️ Podcast <b>semanal</b></span>
-      <span class="badge">📚 <b>22 e-books</b> + 2 kits publicados</span>
-      <span class="badge">🤖 Autor de conteúdo sobre <b>IA</b></span>
-    </div>
-  </header>
-
-  <!-- PODCAST: atualizar semanalmente com os novos episódios -->
-  <section id="podcast">
-    <h2><span class="bar"></span>🎙️ Meu podcast</h2>
-    <p class="sub">Toda semana, um episódio novo para você perder o medo da tecnologia e usar a IA a seu favor.</p>
-    <div class="podcast">
-      <div style="width:190px;height:190px;border-radius:14px;background:linear-gradient(135deg,#ffb020,#22c1a3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#101736;padding:14px"><div style="font-size:2.6rem">🎙️</div><div style="font-weight:800;line-height:1.25">NUNCA É TARDE<br>PRA TECNOLOGIA</div><div style="font-size:.85rem;font-weight:700;margin-top:6px">para quem tem 40+</div></div>
-      <div>
-        <h3>Nunca é Tarde pra Tecnologia</h3>
-        <p>Um podcast jornalístico feito para o público 40+: pesquisas reais sobre o que as pessoas querem aprender, explicadas com calma e sem complicação. Porque a idade nunca será o limite para aprender.</p>
-        <a class="btn green" href="https://open.spotify.com/show/1SxVOOTwHl2qMzgPiRj2UT" target="_blank" rel="noopener">▶ Ouvir no Spotify</a>
-      </div>
-    </div>
-    <div class="eps">
-      <div class="ep"><div><b>Ep. 1 — Você não ficou para trás: deixe seu celular confortável</b><br><span>Estreia · 24/12/2026</span></div><a href="https://open.spotify.com/episode/0oJpK8TIoLPxmZtqUQV1T8" target="_blank" rel="noopener">Ouvir episódio →</a></div>
-      <!-- NOVO EPISÓDIO: copiar o bloco .ep acima, trocar título, data e link -->
-    </div>
-  </section>
-
-  <section id="sobre">
-    <h2><span class="bar"></span>👋 Quem sou eu</h2>
-    <div class="about">
-      <p>Sou <b>Alexandre Menezes Ferreira</b>, de Italva, no Rio de Janeiro. Formado em <b>Marketing Digital</b>, com <b>MBA em Liderança e Coaching na Gestão de Pessoas</b>, trabalho nos Correios e estudo tecnologia desde 2021 — Python, machine learning e inteligência artificial.</p>
-      <p>Depois dos 40, descobri que a IA pode ser uma grande aliada de quem acha que "ficou para trás". Hoje escrevo e-books práticos, apresento um podcast semanal e produzo conteúdo para ajudar pessoas comuns a usar a tecnologia com confiança — sem promessas milagrosas, com passo a passo de verdade.</p>
-      <div class="social">
-        <a href="https://www.instagram.com/alexmenfer" target="_blank" rel="noopener">📷 Instagram @alexmenfer</a>
-        <a href="https://github.com/gitmenezes" target="_blank" rel="noopener">💻 GitHub</a>
-        <a href="https://x.com/xandmenezes" target="_blank" rel="noopener">𝕏 @xandmenezes</a>
-        <a href="https://open.spotify.com/show/1SxVOOTwHl2qMzgPiRj2UT" target="_blank" rel="noopener">🎧 Spotify</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="habilidades">
-    <h2><span class="bar"></span>🤖 Minhas habilidades com IA</h2>
-    <p class="sub">O que eu estudo, pratico e ensino nos meus livros e no podcast.</p>
-    <div class="skills">
-      <div class="skill"><h3>Inteligência artificial aplicada</h3><p>Uso diário de IA para texto, imagem, vídeo, música e áudio — Google Flow, NotebookLM, agentes de IA e assistentes no WhatsApp, sempre com foco prático para leigos.</p></div>
-      <div class="skill"><h3>Programação e automação</h3><p>Python, machine learning e processamento de linguagem natural (PLN), com projetos públicos no GitHub desde 2021 — de bots de Telegram a um app de OCR para os Correios.</p></div>
-      <div class="skill"><h3>Criação de conteúdo digital</h3><p>Produção de e-books, podcasts e vídeos com ferramentas de IA gratuitas ou de baixo custo, do roteiro à capa — o mesmo método que ensino nos meus produtos.</p></div>
-      <div class="skill"><h3>Ensino para iniciantes e 40+</h3><p>Linguagem simples, exemplos do dia a dia e ritmo calmo: tecnologia explicada para quem está começando do zero, em qualquer idade.</p></div>
-    </div>
-  </section>
-
-  <!-- LIVROS: grade de produtos à venda na Hotmart -->
-  <section id="livros">
-    <h2><span class="bar"></span>📚 Meus e-books à venda</h2>
-    <p class="sub">Guias práticos e ilustrados, em linguagem simples. Compra segura pela Hotmart, com 7 dias de garantia.</p>
-    <div class="grid">
-      <div class="book kit"><span class="tag">KIT</span><h3>Kit IA na Prática — Agente de IA, IA do Afiliado e NotebookLM</h3><div class="price">R$ 79,90</div><a class="buy" href="https://pay.hotmart.com/M109171312A" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book kit"><span class="tag">KIT</span><h3>Kit Crie e Venda — Podcast com IA, Primeiro App e WhatsApp para Vender Serviços</h3><div class="price">R$ 64,90</div><a class="buy" href="https://pay.hotmart.com/H109171361A" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>IA do Afiliado</h3><div class="price">R$ 51,30</div><a class="buy" href="https://pay.hotmart.com/K109170779A" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Seu Primeiro Agente de IA</h3><div class="price">R$ 45,00</div><a class="buy" href="https://pay.hotmart.com/O109169765P" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Estude para Concurso com IA</h3><div class="price">R$ 43,60</div><a class="buy" href="https://pay.hotmart.com/A109160715N" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Uma Música Só Sua</h3><div class="price">R$ 43,50</div><a class="buy" href="https://pay.hotmart.com/N109161117I" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Podcast no Celular com IA</h3><div class="price">R$ 42,30</div><a class="buy" href="https://pay.hotmart.com/Y109170939J" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Fotos Antigas Novas de Novo</h3><div class="price">R$ 36,00</div><a class="buy" href="https://pay.hotmart.com/M109160393N" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Decore sem Gastar</h3><div class="price">R$ 34,60</div><a class="buy" href="https://pay.hotmart.com/J109161056K" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Seu Negócio no Google</h3><div class="price">R$ 34,10</div><a class="buy" href="https://pay.hotmart.com/W109160995B" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Edital sem Medo</h3><div class="price">R$ 33,30</div><a class="buy" href="https://pay.hotmart.com/O109170830D" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Meu Primeiro App com IA</h3><div class="price">R$ 31,80</div><a class="buy" href="https://pay.hotmart.com/A109170749W" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Muse no WhatsApp</h3><div class="price">R$ 30,50</div><a class="buy" href="https://pay.hotmart.com/D109159366I" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Crie o Joguinho da Família com IA</h3><div class="price">R$ 30,15</div><a class="buy" href="https://pay.hotmart.com/J109170988W" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>NotebookLM sem Mistério</h3><div class="price">R$ 27,00</div><a class="buy" href="https://pay.hotmart.com/N109170698N" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Chega de Áudio Longo</h3><div class="price">R$ 27,00</div><a class="buy" href="https://pay.hotmart.com/A109170886F" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Guia Ilustrado do Google Flow</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/L109158789L" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>WhatsApp sem Medo 2026</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/G109160810E" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>IA na Lição de Casa</h3><div class="price">R$ 26,90</div><a class="buy" href="https://pay.hotmart.com/X109160903Y" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>WhatsApp para Vender Serviços</h3><div class="price">R$ 25,10</div><a class="buy" href="https://pay.hotmart.com/F109171032S" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Copie e Cole: 100 Prompts para Fotos Incríveis com IA</h3><div class="price">R$ 22,00</div><a class="buy" href="https://pay.hotmart.com/T109160481K" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Vídeo com IA sem Gastar Nada</h3><div class="price">R$ 20,60</div><a class="buy" href="https://pay.hotmart.com/R109160558Q" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Figurinhas da Copa 2026 com IA</h3><div class="price">R$ 17,90</div><a class="buy" href="https://pay.hotmart.com/P109160636O" target="_blank" rel="noopener">Comprar</a></div>
-      <div class="book"><h3>Slides Prontos com IA</h3><div class="price">R$ 15,70</div><a class="buy" href="https://pay.hotmart.com/W109169942K" target="_blank" rel="noopener">Comprar</a></div>
-    </div>
-    <p class="sub" style="margin-top:16px">Os mesmos livros também estão na Monetizze e na Kiwify. Afiliados ganham 50% de comissão em todos os produtos.</p>
-  </section>
-
-  <section id="afiliados">
-    <h2><span class="bar"></span>🤝 Seja afiliado — ganhe 50% por venda</h2>
-    <p class="sub">Você divulga, a Hotmart cuida da venda e da entrega, e você recebe <strong>50% de comissão</strong> em cada venda. Afiliação de 1 clique, sem aprovação, com atribuição eterna (último clique). Escolha um livro e clique em "Quero me afiliar" para pegar seu link:</p>
-    <div class="grid">
-      <div class="book"><h3>Kit IA na Prática — Agente de IA, IA do Afiliado e NotebookLM</h3><div class="price">50% de R$ 79,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3532K109171333" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Kit Crie e Venda — Podcast com IA, Primeiro App e WhatsApp para Vender Serviços</h3><div class="price">50% de R$ 64,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3555K109171382" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>IA do Afiliado</h3><div class="price">50% de R$ 51,30 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3327I109170800" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Seu Primeiro Agente de IA</h3><div class="price">50% de R$ 45,00 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/2921S109169786" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Estude para Concurso com IA</h3><div class="price">50% de R$ 43,60 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160718" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Uma Música Só Sua</h3><div class="price">50% de R$ 43,50 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/8207U109161138" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Podcast no Celular com IA</h3><div class="price">50% de R$ 42,30 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3383P109170960" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Fotos Antigas Novas de Novo</h3><div class="price">50% de R$ 36,00 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160401" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Decore sem Gastar</h3><div class="price">50% de R$ 34,60 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/8173D109161077" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Seu Negócio no Google</h3><div class="price">50% de R$ 34,10 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/8135S109161016" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Edital sem Medo</h3><div class="price">50% de R$ 33,30 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3344E109170851" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Meu Primeiro App com IA</h3><div class="price">50% de R$ 31,80 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3310M109170770" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Muse no WhatsApp</h3><div class="price">50% de R$ 30,50 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109159387" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Crie o Joguinho da Família com IA</h3><div class="price">50% de R$ 30,15 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3400C109171009" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>NotebookLM sem Mistério</h3><div class="price">50% de R$ 27,00 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3293N109170719" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Chega de Áudio Longo</h3><div class="price">50% de R$ 27,00 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3363C109170907" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Guia Ilustrado do Google Flow</h3><div class="price">50% de R$ 26,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7220G109158810" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>WhatsApp sem Medo 2026</h3><div class="price">50% de R$ 26,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160817" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>IA na Lição de Casa</h3><div class="price">50% de R$ 26,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/8088I109160924" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>WhatsApp para Vender Serviços</h3><div class="price">50% de R$ 25,10 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3420W109171053" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Copie e Cole: 100 Prompts para Fotos Incríveis com IA</h3><div class="price">50% de R$ 22,00 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160486" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Vídeo com IA sem Gastar Nada</h3><div class="price">50% de R$ 20,60 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160564" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Figurinhas da Copa 2026 com IA</h3><div class="price">50% de R$ 17,90 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/7441M109160648" target="_blank" rel="noopener">Quero me afiliar</a></div>
-      <div class="book"><h3>Slides Prontos com IA</h3><div class="price">50% de R$ 15,70 por venda</div><a class="buy" href="https://affiliate.hotmart.com/affiliate-recruiting/view/3002S109169963" target="_blank" rel="noopener">Quero me afiliar</a></div>
-    </div>
-    <p class="sub" style="margin-top:16px">Os mesmos produtos também aceitam afiliados na Monetizze e na Kiwify, também a 50% — basta buscar pelo título na área de afiliados de cada plataforma.</p>
-  </section>
-
-  <footer>
-    <p>© 2026 Alexandre Menezes Ferreira · Italva/RJ · Página atualizada toda semana com os novos episódios do podcast e os lançamentos.</p>
-  </footer>
-
+<header>
+<img class="avatar" src="imagens/foto-alexandre.jpg" alt="Foto de Alexandre Menezes Ferreira">
+<h1>Alexandre Menezes Ferreira</h1>
+<p class="tagline">Tecnologia sem idade — IA, livros e podcast para aprender no seu ritmo.</p>
+<div class="badges">
+<span class="badge">🎙️ <b>Podcast</b> Nunca é Tarde pra Tecnologia</span>
+<span class="badge">📚 Autor de e-books de IA</span>
+<span class="badge">👨‍🏫 Professor</span>
+</div>
+</header>
+<section class="podcast-sec">
+<h2><span class="bar"></span>🎙️ Podcast — Nunca é Tarde pra Tecnologia</h2>
+<p class="sub">Conversas claras e sem pressa sobre tecnologia, inteligência artificial e vida digital — para todas as idades.</p>
+<div class="podcast">
+<img src="imagens/capa-podcast.jpg" alt="Capa do podcast Nunca é Tarde pra Tecnologia">
+<div>
+<h3>Nunca é Tarde pra Tecnologia</h3>
+<p>Episódios novos sobre IA, celular, segurança digital e o futuro do trabalho — explicados de forma simples.</p>
+<a class="btn" href="https://open.spotify.com/show/4b4gYgDq9tZ1qYlLkXoJ2m" target="_blank" rel="noopener">Ouvir o podcast no Spotify</a>
+</div>
+</div>
+<div class="manual">
+<p>🎁 Manual gratuito do podcast — Celular Confortável: configure a letra, os ícones e o brilho da sua tela, passo a passo, no Android e no iPhone.</p>
+<a class="btn" href="manuais/manual-celular-confortavel.pdf" target="_blank" rel="noopener">Baixar o manual grátis (PDF)</a>
+</div>
+<div class="eps">
+<div class="ep"><b>Ep. 2 — Celular Confortável</b><span>Deixe a letra maior, os ícones mais visíveis e a tela mais confortável para os olhos.</span></div>
+<div class="ep"><b>Ep. 1 — IA sem medo</b><span>O que é inteligência artificial e como ela já faz parte do seu dia a dia.</span></div>
+</div>
+</section>
+<section>
+<h2><span class="bar"></span>🤖 Habilidades em IA</h2>
+<p class="sub">O que eu ensino e aplico na prática.</p>
+<div class="grid">
+<div class="card"><h3>ChatGPT e assistentes de IA</h3><p>Como fazer boas perguntas, organizar a rotina e criar textos com ajuda da IA.</p></div>
+<div class="card"><h3>IA para estudos e trabalho</h3><p>Resumos, planilhas, apresentações e revisão — com mais rapidez e menos esforço.</p></div>
+<div class="card"><h3>Imagens e vídeos com IA</h3><p>Crie capas, ilustrações e vídeos curtos mesmo sem experiência em design.</p></div>
+<div class="card"><h3>Segurança e privacidade</h3><p>Proteja seus dados, reconheça golpes e use a IA com responsabilidade.</p></div>
+</div>
+</section>
+<section>
+<h2><span class="bar"></span>📚 Livros</h2>
+<p class="sub">E-books de inteligência artificial escritos por mim.</p>
+<div class="books">
+<div class="book">
+<img src="imagens/livro-ia-pratica.jpg" alt="Capa do livro IA na Prática">
+<h3>IA na Prática</h3>
+<p>Um guia direto para usar inteligência artificial no dia a dia.</p>
+<div class="price">R$ 29,90</div>
+<a class="btn" href="https://www.amazon.com.br/dp/B0DUMMY001" target="_blank" rel="noopener">Ver na Amazon</a>
+</div>
+<div class="book">
+<img src="imagens/livro-chatgpt.jpg" alt="Capa do livro ChatGPT para Iniciantes">
+<h3>ChatGPT para Iniciantes</h3>
+<p>Do primeiro prompt aos usos avançados, passo a passo.</p>
+<div class="price">R$ 24,90</div>
+<a class="btn" href="https://www.amazon.com.br/dp/B0DUMMY002" target="_blank" rel="noopener">Ver na Amazon</a>
+</div>
+</div>
+</section>
+<section>
+<h2><span class="bar"></span>🛒 Indicações e afiliados</h2>
+<p class="sub">Produtos que eu uso e recomendo. Ao comprar por estes links, eu posso receber uma comissão — sem custo extra para você.</p>
+<div class="aff">
+<div class="card">
+<img src="imagens/produto-echo.jpg" alt="Amazon Echo Dot">
+<h3>Amazon Echo Dot</h3>
+<p>Assistente de voz Alexa para facilitar a rotina em casa.</p>
+<a class="btn green" href="https://www.amazon.com.br/dp/B0DUMMY003?tag=alexandremene-20" target="_blank" rel="noopener">Ver oferta na Amazon</a>
+</div>
+<div class="card">
+<img src="imagens/produto-kindle.jpg" alt="Kindle">
+<h3>Kindle</h3>
+<p>Leitura confortável, com letra ajustável e milhares de livros.</p>
+<a class="btn green" href="https://www.amazon.com.br/dp/B0DUMMY004?tag=alexandremene-20" target="_blank" rel="noopener">Ver oferta na Amazon</a>
+</div>
+</div>
+</section>
+<footer>
+<p>© 2026 Alexandre Menezes Ferreira — Tecnologia sem idade.</p>
+<p>Contato: <a href="mailto:alexmenezesferreira@gmail.com">alexmenezesferreira@gmail.com</a></p>
+</footer>
 </div>
 </body>
 </html>
